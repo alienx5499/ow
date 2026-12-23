@@ -23,7 +23,7 @@ test('optional', t => {
 	});
 
 	t.notThrows(() => {
-		ow((() => {}) as any as ((() => void) | undefined), ow.optional.function);
+		ow(() => {}, ow.optional.function);
 	});
 
 	t.throws(() => {
