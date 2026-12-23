@@ -70,7 +70,7 @@ export function partial(object: Record<string, unknown>, shape: Shape, parent?: 
 			const shapeValue = shape[key];
 
 			if (isPredicate(shapeValue)) {
-				const predicate = shapeValue as BasePredicate;
+				const predicate = shapeValue;
 				// Skip absent properties that don't exist in the object
 				if (predicate[absentSymbol] && !(key in object)) {
 					continue;
@@ -123,7 +123,7 @@ export function exact(object: Record<string, unknown>, shape: Shape, parent?: st
 			const shapeValue = shape[key];
 
 			if (isPredicate(shapeValue)) {
-				const predicate = shapeValue as BasePredicate;
+				const predicate = shapeValue;
 				// Skip absent properties that don't exist in the object
 				if (predicate[absentSymbol] && !(key in object)) {
 					continue;

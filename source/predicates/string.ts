@@ -113,7 +113,7 @@ export class StringPredicate extends Predicate<string> {
 				return `Expected ${label} to be one of \`${printedList}\`, got \`${value}\``;
 			},
 			validator: value => list.includes(value),
-		}) as unknown as Predicate<S[number]>;
+		});
 	}
 
 	/**
